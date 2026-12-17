@@ -19,17 +19,17 @@ codici fermata: ['0075', '0084', '0153']
 esempio bus: esci 16:16, arrivi 17:34: 1 MENOTTI 2/CHIESA 16:19 > PACINOTTI/FIUMARA 16:35 + 18 PACINOTTI/FIUMARA 16:37 > BRIGNOLE FS/ 17:05 + 15 BRIGNOLE FS/CAPOLINEA 17:10 > V MAGGIO 4/QUARTO FS 17:32
 codici fermata: ['0075', '0084', '0298']
 esempio bus: esci 16:30, arrivi 17:58: 3 MENOTTI 2/CHIESA 16:33 > PIERAGOSTINI/FIUMARA 16:49 + 18 PACINOTTI/FIUMARA 16:56 > BRIGNOLE FS/ 17:25 + 15 BUENOS AIRES 1/LAMBRUSCHINI 17:35 > V MAGGIO 4/QUARTO FS 17:56
-reti per la scheda Viaggio: 4 file, 3075 KB in tutto, il più grande 838 KB
-ATTENZIONE: nessun treno negli orari dal 2026-12-14
+reti per la scheda Viaggio: 3 file, 2237 KB in tutto, il più grande 838 KB
+ATTENZIONE: nessun treno negli orari dal 2026-12-16
 
 # Prova scheda Viaggio
-rete: 2646 fermate, 524 percorsi di linea, 838 KB, preparata in 8 ms
-Via Menotti > Piazza De Ferrari, ore 08:00: treno 0, bus 29, misto 0 (66 ms)
+rete: 2646 fermate, 524 percorsi di linea, 838 KB, preparata in 13 ms
+Via Menotti > Piazza De Ferrari, ore 08:00: treno 0, bus 29, misto 0 (126 ms)
   bus: 08:07-09:07, 5' a piedi, 1 MENOTTI 2/CHIESA 08:13 > CARICAMENTO/ACQUARIO 08:54, 9' a piedi
-Brignole > Nervi, ore 18:00: treno 0, bus 18, misto 0 (74 ms)
+Brignole > Nervi, ore 18:00: treno 0, bus 18, misto 0 (105 ms)
   bus: 18:02-18:51, 2' a piedi, 15 BRIGNOLE FS/CAPOLINEA 18:05 > OBERDAN 2/PONTE DI NERVI 18:39, 12' a piedi
-Marassi > Pegli, ore 07:30: treno 0, bus 21, misto 0 (34 ms)
+Marassi > Pegli, ore 07:30: treno 0, bus 21, misto 0 (60 ms)
   bus: 07:33-08:48, 2' a piedi, 37 BERTUCCIONI 2/DE STEFANIS 07:36 > BRIGNOLE FS/ 07:47 + MM BRIGNOLE/METRO 07:51 > DINEGRO/METRO 08:02 + 1 BUOZZI 2/METRO-LANTERNA 08:05 > PEGLI 1/PORTICCIOLO 08:45, 3' a piedi
 
 # Prova ponte live
-{"bus":{"0075":[{"line":"653","dest":"RIVAROLO","time":"20:35","min":null},{"line":"3/","dest":"RIM. CORNIGL.","time":"20:37","min":2},{"line":"3/","dest":"RIM. CORNIGL.","time":"20:41","min":6},{"line":"1","dest":"CARICAMENTO","time":"20:45","min":10},{"line":"1/","dest":"RIM. CORNIGL.","time":"20:46","min":11},{"line":"1","dest":"CARICAMENTO","time":"20:55","min":20},{"line":"1/","dest":"RIM. CORNIGL.","time":"21:02","min":27}]},"train":{"GENOVA SESTRI PONENTE":null,"GENOVA BRIGNOLE":null},"errors":{"GENOVA BRIGNOLE":"ViaggiaTreno 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"ht","GENOVA SESTRI PONENTE":"ViaggiaTreno 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"ht"},"at":"2026-12-14T19:35:03.813Z"}
+{"bus":{"0075":[{"line":"3","dest":"PRINCIPE FS","time":"10:49","min":3},{"line":"1","dest":"CARICAMENTO","time":"10:52","min":6},{"line":"128","dest":"ERZELLI","time":"10:52","min":6},{"line":"1","dest":"CARICAMENTO","time":"11:02","min":16},{"line":"172","dest":"SESTRI","time":"11:03","min":16},{"line":"159","dest":"SESTRI","time":"11:03","min":17},{"line":"3","dest":"PRINCIPE FS","time":"11:07","min":21},{"line":"1","dest":"CARICAMENTO","time":"11:11","min":25},{"line":"1","dest":"CARICAMENTO","time":"11:13","min":null}]},"train":{"GENOVA SESTRI PONENTE":null,"GENOVA BRIGNOLE":null},"errors":{"GENOVA SESTRI PONENTE":"ViaggiaTreno 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"ht","GENOVA BRIGNOLE":"ViaggiaTreno 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"ht"},"at":"2026-12-17T09:46:58.174Z"}
